@@ -44,7 +44,7 @@ evaluateLoan(
     30.9,
 )
 
-/* 
+
 
 // TC#2 - for multiple checks
 evaluateLoan(
@@ -63,4 +63,4 @@ evaluateLoan(
     true,
     39.1,
 )
- */
+ 
